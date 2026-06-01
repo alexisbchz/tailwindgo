@@ -1,0 +1,9 @@
+# Binaries
+/bin/
+/tailwind
+
+# Go fuzz crash corpus
+**/testdata/fuzz/
+
+# Editor and OS
+.DS_Store
